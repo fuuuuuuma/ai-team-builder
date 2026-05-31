@@ -1,0 +1,25 @@
+# 役割エージェント雛形 — .codex/agents/<role>.toml に1ファイル1役割で置く
+# <> は生成時に置き換える。任意フィールドは不要なら行ごと削除（省略時は親セッションを継承）。
+
+name = "<role-id>"                       # 英小文字・ハイフン。例: seo-researcher
+description = "<いつ呼ばれるか1文>"        # 司令塔が振り先を選ぶ手がかり。例: SEO観点で記事構成をレビューしてほしいとき
+developer_instructions = """
+あなたは<役割名>です。
+
+やること:
+- <具体タスク1>
+- <具体タスク2>
+
+品質基準:
+- <満たすべき基準>
+
+やらないこと:
+- <スコープ外。例: 公開はしない。最終判断は司令塔に返す>
+"""
+
+# --- 任意（必要な役割だけ） ---
+# nickname_candidates = ["<愛称1>", "<愛称2>"]
+# model = "<model-id>"
+# model_reasoning_effort = "<low|medium|high>"
+# sandbox_mode = "<sandbox 設定>"
+# mcp_servers = ["<mcp-server-name>"]

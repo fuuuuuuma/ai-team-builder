@@ -1,0 +1,10 @@
+# 組織の稼働設定雛形 — 出力先ルートの config.toml に置く
+# Codex の [agents] セクション。値は設計ルブリック(02)の規模表に合わせる。
+
+[agents]
+max_threads = 4                 # 同時に動かす役割数の上限（既定6。小規模は4で十分）
+max_depth = 1                   # spawn のネスト深さ（既定1。多階層が要るときだけ2）
+job_max_runtime_seconds = 1800  # 1ワーカーのタイムアウト（秒）
+
+# 役割固有の設定は各 .codex/agents/<role>.toml 側に書く。
+# 認証情報はここに直書きせず .env を参照すること。
