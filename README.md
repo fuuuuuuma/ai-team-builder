@@ -26,8 +26,8 @@
 ### 1. 手元に持ってくる
 
 ```bash
-git clone https://github.com/<your-account>/codex-org-builder.git
-cd codex-org-builder
+git clone https://github.com/fuuuuuuma/ai-team-builder.git
+cd ai-team-builder
 ```
 
 （`git` を使わない場合は、GitHub の「Code › Download ZIP」で落として展開してもOK）
